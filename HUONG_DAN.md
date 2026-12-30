@@ -33,7 +33,7 @@ và trang chính chỉ tải bản thu nhỏ vừa khung hiển thị, nên 25 c
 2. **Build → Firestore Database → Create database**, chọn vị trí `asia-southeast1` (Singapore), chế độ **production**.
 3. Trong Firestore, mở tab **Rules**, dán toàn bộ nội dung file `firestore.rules` vào, rồi bấm **Publish**.
 4. **Build → Authentication → Get started → Sign-in method → Google → Enable**.
-5. Ở **Authentication → Settings → Authorized domains**, thêm domain Vercel của bạn (vd: `bngbtran.vercel.app`).
+5. Ở **Authentication → Settings → Authorized domains**, thêm domain Vercel của bạn (vd: `btrvn.vercel.app`).
 6. Bấm ⚙ **Project settings → General → Your apps → biểu tượng `</>` (Web)**, đặt tên app rồi bấm Register.
    Chép các giá trị `apiKey`, `authDomain`, `projectId`, `appId` vào `FIREBASE` trong `assets/js/config.js`.
 
@@ -143,9 +143,9 @@ Thêm vào mảng `PROJECTS`:
 ## Đưa lên mạng bằng Vercel
 
 1. Đẩy code lên GitHub (`git push`).
-2. Vào https://vercel.com/new, đăng nhập bằng GitHub, chọn repo `bngbtran` → **Import**.
+2. Vào https://vercel.com/new, đăng nhập bằng GitHub, chọn repo `btrvn` → **Import**.
 3. **Framework Preset:** `Other`. Để trống Build Command và Output Directory (site tĩnh, không cần build) → **Deploy**.
-4. Xem domain Vercel cấp ở **Settings → Domains** (vd: `bngbtran.vercel.app`). Thêm domain đó vào
+4. Xem domain Vercel cấp ở **Settings → Domains** (vd: `btrvn.vercel.app`). Thêm domain đó vào
    Firebase → **Authentication → Settings → Authorized domains**, nếu không sẽ không đăng nhập được trang admin.
 
 Từ đó, mỗi lần `git push` lên nhánh `main`, Vercel sẽ tự deploy lại.

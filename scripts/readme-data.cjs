@@ -4,7 +4,7 @@
    Không đọc được nguồn sống thì báo lỗi, để không ghi đè README bằng dữ liệu dự phòng. */
 const fs = require("fs"), path = require("path"), vm = require("vm");
 
-const SITE = process.env.README_SITE || "https://bngbtran.vercel.app";
+const SITE = process.env.README_SITE || "https://btrvn.vercel.app";
 const API = "/api/github-projects";
 let apiOk = false;
 

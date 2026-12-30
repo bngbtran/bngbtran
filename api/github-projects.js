@@ -5,11 +5,11 @@
    Không cần token: đọc trang danh sách công khai; thông tin repo lấy từ REST API công khai.
    Kết quả lưu tạm ở CDN của Vercel để không gọi GitHub quá nhiều.
    ========================================================= */
-const OWNER = "bngbtran";
+const OWNER = "btrvn";
 const PRODUCT_LIST = "study";
 const COURSE_LISTS = { fpt: "fpt-university", fsb: "fsb" };
 const PAGE_SIZE = 30; // GitHub hiện tối đa 30 repo mỗi trang danh sách
-const HEADERS = { "User-Agent": "bngbtran-portfolio" };
+const HEADERS = { "User-Agent": "btrvn-portfolio" };
 
 const decode = (s = "") =>
   s

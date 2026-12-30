@@ -171,7 +171,7 @@ def pic(name, alt, width="100%"):
     return (f'<picture>\n  <source media="(prefers-color-scheme: dark)" srcset="images/readme/{name}-dark.svg" />\n'
             f'  <img src="images/readme/{name}-light.svg" alt="{e(alt)}" width="{width}" />\n</picture>')
 
-SITE = "https://bngbtran.vercel.app"
+SITE = "https://btrvn.vercel.app"
 def asset(u):
     return re.sub(r"^\./", "", u or "")
 # GitHub bỏ CSS nên chỉ ảnh align="right" mới đẩy được năm sang lề phải cùng dòng với tên.

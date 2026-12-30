@@ -169,7 +169,7 @@ const Store = (() => {
           githubIntro: r.description || "",
           intro: r.description || note.intro || seed.intro || "",
           language: r.language || seed.language || "",
-          url: r.url || `https://github.com/bngbtran/${r.name}`,
+          url: r.url || `https://github.com/btrvn/${r.name}`,
         };
       });
     });
